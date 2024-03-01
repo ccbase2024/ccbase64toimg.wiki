@@ -1,4 +1,4 @@
-# https://tea.xyz/what-is-this-file
+#https://github.com/cocos2d/cocos2d-html5.git
 ---
 version: 1.0.0
 codeOwners:
